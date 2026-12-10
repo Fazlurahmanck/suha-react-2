@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "build",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/python-full-stack-with-react/index.html", "destination": "/python-full-stack-with-react", "permanent": true },
+    { "source": "/digital-marketing-with-graphic-design/index.html", "destination": "/digital-marketing-with-graphic-design", "permanent": true },
+    { "source": "/data-science-with-analytics/index.html", "destination": "/data-science-with-analytics", "permanent": true },
+    { "source": "/artificial-intelligence-course/index.html", "destination": "/artificial-intelligence-course", "permanent": true },
+    { "source": "/locations/nilambur/index.html", "destination": "/locations/nilambur", "permanent": true },
+    { "source": "/locations/kochi/index.html", "destination": "/locations/kochi", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/python-full-stack-with-react", "destination": "/python-full-stack-with-react/index.html" },
+    { "source": "/digital-marketing-with-graphic-design", "destination": "/digital-marketing-with-graphic-design/index.html" },
+    { "source": "/data-science-with-analytics", "destination": "/data-science-with-analytics/index.html" },
+    { "source": "/artificial-intelligence-course", "destination": "/artificial-intelligence-course/index.html" },
+    { "source": "/locations/nilambur", "destination": "/locations/nilambur/index.html" },
+    { "source": "/locations/kochi", "destination": "/locations/kochi/index.html" }
+  ]
+}

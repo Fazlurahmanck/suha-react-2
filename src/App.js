@@ -5,30 +5,30 @@ import { Autoplay } from "swiper/modules";
 import "swiper/css";
 
 const placements = [
-  "adharsh.jpg",
-  "adilck.jpg",
-  "shadiya.jpg",
-  "jishnu.jpg",
-  "shifa.jpg",
-  "jasim.jpg",
-  "jayasree.jpg",
-  "hiba mol.jpg",
-  "arjun.jpg",
-  "ashitha.jpg",
-  "midhun ok.jpg",
-  "PLACEMENT HENNA PARWEEN.jpg",
-  "shemil.jpg",
-  "shibila.jpg",
-  "adhil dm diya.jpg"
+  ["adharsh.jpg", "Adharsh P"],
+  ["adilck.jpg", "Adhil CK"],
+  ["shadiya.jpg", "Shadhiya V"],
+  ["jishnu.jpg", "Jishnu KP"],
+  ["shifa.jpg", "Shifa"],
+  ["jasim.jpg", "Jasim"],
+  ["jayasree.jpg", "Jayasree"],
+  ["hiba mol.jpg", "Hebamol C"],
+  ["arjun.jpg", "Arjun P"],
+  ["ashitha.jpg", "Ashitha"],
+  ["midhun ok.jpg", "Midhun OK"],
+  ["PLACEMENT HENNA PARWEEN.jpg", "Henna Parween K"],
+  ["shemil.jpg", "Shemil PT"],
+  ["shibila.jpg", "Shibila"],
+  ["adhil dm diya.jpg", "Muhammed Adhil"]
 ];
 
 const group = [
-  "/grp_img/WhatsApp Image 2025-05-06 at 11.00.44_20c3ecaa.jpg",
-  "/grp_img/WhatsApp Image 2025-05-06 at 11.00.44_abf936c3.jpg",
-  "/grp_img/WhatsApp Image 2025-05-06 at 11.00.44_ae24b114.jpg",
-  "/grp_img/WhatsApp Image 2025-05-06 at 11.00.45_914a6e71.jpg",
-  "/grp_img/WhatsApp Image 2025-05-06 at 11.00.45_a0ae720b.jpg",
-  "/grp_img/WhatsApp Image 2025-05-06 at 11.00.46_93ba8941.jpg",
+  ["/grp_img/WhatsApp Image 2025-05-06 at 11.00.44_20c3ecaa.jpg", "Group photo at a Suha Group event"],
+  ["/grp_img/WhatsApp Image 2025-05-06 at 11.00.44_abf936c3.jpg", "Suha Digitech reception and office entrance"],
+  ["/grp_img/WhatsApp Image 2025-05-06 at 11.00.44_ae24b114.jpg", "Certificate presentation at a Suha Group event"],
+  ["/grp_img/WhatsApp Image 2025-05-06 at 11.00.45_914a6e71.jpg", "Attendees at a Suha Group gathering"],
+  ["/grp_img/WhatsApp Image 2025-05-06 at 11.00.45_a0ae720b.jpg", "Suha Medical Centre exterior and group photo"],
+  ["/grp_img/WhatsApp Image 2025-05-06 at 11.00.46_93ba8941.jpg", "Suha Gold & Diamonds storefront"],
 ];
 
 
@@ -106,11 +106,11 @@ function MyComponent() {
           </button>
 
           <div className={`nav-links ${menuOpen ? "show" : ""}`} id="navLinks">
-            <a href="#home">Home</a>
-            <a href="#course">Courses</a>
-            <a href="#who-we-are">Blog</a>
-            <a href="#company">About Us</a>
-            <a href="#foot">Contact</a>
+            <a href="#home" onClick={() => setMenuOpen(false)}>Home</a>
+            <a href="#course" onClick={() => setMenuOpen(false)}>Courses</a>
+            <a href="#who-we-are" onClick={() => setMenuOpen(false)}>About Us</a>
+            <a href="#company" onClick={() => setMenuOpen(false)}>Suha Group</a>
+            <a href="#foot" onClick={() => setMenuOpen(false)}>Contact</a>
           </div>
         </div>
       </nav>
@@ -121,12 +121,13 @@ function MyComponent() {
           <div className="content">
             <div className="left">
               <h1>
-                <span>Upgrade</span> Your Tech Career with Kerala’s Top Institute
+                <span>IT &amp; Digital Skills</span> Training in Nilambur and Kochi
               </h1>
 
               <p>
-                Join the future of AI, software development, data science and digital marketing training with real-time
-                projects, mentorship, and hands-on learning in Kochi and Nilambur, kerala
+                Explore job-oriented IT courses in Kerala with hands-on projects and mentorship.
+                Choose from Python Full Stack Development with React, Digital Marketing with Graphic Design,
+                Data Science with Analytics, and Artificial Intelligence (AI).
               </p>
 
               <div className="cta-group">
@@ -151,7 +152,7 @@ function MyComponent() {
 
             <div className="right">
               <div className="image-wrap">
-                <img src="/images/men.png" alt="Student" />
+                <img src="/images/men.png" alt="" width="1496" height="1051" fetchPriority="high" />
               </div>
             </div>
           </div>
@@ -180,10 +181,10 @@ function MyComponent() {
               disableOnInteraction: false,
             }}
           >
-            {placements.map((img) => (
+            {placements.map(([img, name]) => (
               <SwiperSlide key={img}>
                 <div className="slide-content">
-                  <img src={`images/${img}`} alt="Placement" />
+                  <img loading="lazy" decoding="async" src={`images/${img}`} alt={`Placement announcement for ${name}`} />
                 </div>
               </SwiperSlide>
             ))}
@@ -198,50 +199,50 @@ function MyComponent() {
         <div className="course-container">
 
           <div className="course-card">
-            <img src="/images/ai image.jpg" alt="Artificial Intelligence" className="course-image" />
-            <div className="course-title">Artificial Intelligence (AI)</div>
+            <img loading="lazy" decoding="async" src="/images/ai image.jpg" alt="" className="course-image" />
+            <h3 className="course-title">Artificial Intelligence (AI)</h3>
             <div className="course-info">
               <p><i className="fa-regular fa-clock"></i> Duration: <strong>1 Year</strong></p>
               <p>💼 100% Placement Assistance</p>
             </div>
-            <a href="https://wa.me/918590338499?text=Artificial%20Intelligence%20(AI)" className="see-more">
-              Chat on WhatsApp
+            <a href="/artificial-intelligence-course" className="see-more" aria-label="More details about Artificial Intelligence (AI)">
+              More Details
             </a>
           </div>
 
           <div className="course-card">
-            <img src="/images/image.jpg" alt="Python Full Stack" className="course-image" />
-            <div className="course-title">Python Full Stack with React</div>
+            <img loading="lazy" decoding="async" src="/images/image.jpg" alt="" className="course-image" />
+            <h3 className="course-title">Python Full Stack Development with React</h3>
             <div className="course-info">
               <p><i className="fa-regular fa-clock"></i> Duration: <strong>6 Months</strong></p>
               <p>💼 100% Placement Assistance</p>
             </div>
-            <a href="https://wa.me/918590338499?text=python%20full%20stack%20with%20react%20%2C%20details" className="see-more">
-              Chat on WhatsApp
+            <a href="/python-full-stack-with-react" className="see-more" aria-label="More details about Python Full Stack Development with React">
+              More Details
             </a>
           </div>
 
           <div className="course-card">
-            <img src="/images/ds image.jpg" alt="Data Science" className="course-image" />
-            <div className="course-title">Data Science with Analytics</div>
+            <img loading="lazy" decoding="async" src="/images/ds image.jpg" alt="" className="course-image" />
+            <h3 className="course-title">Data Science with Analytics</h3>
             <div className="course-info">
               <p><i className="fa-regular fa-clock"></i> Duration: <strong>7 Months</strong></p>
               <p>💼 100% Placement Assistance</p>
             </div>
-            <a href="https://wa.me/918590338499?text=data%20science%20with%20analytics%2C%20details" className="see-more">
-              Chat on WhatsApp
+            <a href="/data-science-with-analytics" className="see-more" aria-label="More details about Data Science with Analytics">
+              More Details
             </a>
           </div>
 
           <div className="course-card">
-            <img src="/images/digital image.jpg" alt="Digital Marketing with Graphic Design" className="course-image" />
-            <div className="course-title">Digital Marketing with Graphic Design</div>
+            <img loading="lazy" decoding="async" src="/images/digital image.jpg" alt="" className="course-image" />
+            <h3 className="course-title">Digital Marketing with Graphic Design</h3>
             <div className="course-info">
               <p><i className="fa-regular fa-clock"></i> Duration: <strong>6 Months</strong></p>
               <p>💼 100% Placement Assistance</p>
             </div>
-            <a href="https://wa.me/918590338499?text=Digital%20Marketing%20details" className="see-more">
-              Chat on WhatsApp
+            <a href="/digital-marketing-with-graphic-design" className="see-more" aria-label="More details about Digital Marketing with Graphic Design">
+              More Details
             </a>
           </div>
 
@@ -255,16 +256,16 @@ function MyComponent() {
           <div className="who-images">
 
             <div className="main-image">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/images/grand.jpeg"
-                alt="Training sessions at our institute"
+                alt="Guests cutting the ribbon at a Suha Digitech opening"
               />
             </div>
 
             <div className="floating-image">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/images/IMG_6686.JPG"
-                alt="Students learning at our institute"
+                alt="Group gathered at the Suha Digitech reception"
               />
             </div>
 
@@ -283,11 +284,9 @@ function MyComponent() {
             </h2>
 
             <p className="description">
-              We are a top software training institute in Kochi and Nilambur,
-              committed to empowering individuals with the right skills to thrive in
-              the tech world. Our seasoned instructors, well-structured courses,
-              and global connections make us the perfect place to start or
-              advance your tech career.
+              Suha Digitech is an IT training institute with centres in Nilambur and Kochi.
+              Instructors guide learners through software development training, digital marketing and design,
+              data science and analytics, and artificial intelligence training.
             </p>
 
           </div>
@@ -310,7 +309,7 @@ function MyComponent() {
             {teamMembers.map((member, index) => (
               <div className="team-card" key={index}>
 
-                <img src={member.image} alt={member.name} />
+                <img loading="lazy" decoding="async" src={member.image} alt={member.name} />
 
                 <div className="team-info">
                   <h3>{member.name}</h3>
@@ -351,10 +350,10 @@ function MyComponent() {
                 disableOnInteraction: false,
               }}
             >
-              {group.map((img) => (
+              {group.map(([img, alt]) => (
                 <SwiperSlide key={img}>
                   <div className="slide-content">
-                    <img src={img} alt="group" />
+                    <img loading="lazy" decoding="async" src={img} alt={alt} />
                   </div>
                 </SwiperSlide>
               ))}
@@ -370,12 +369,12 @@ function MyComponent() {
             </div>
 
             <div className="logos-container">
-              <div className="logo-box"><img src="/grp_img/GOLD.jpg" alt="Gold" /></div>
-              <div className="logo-box"><img src="/images/LOGOS/MEDICAL.jpg" alt="Medical" /></div>
-              <div className="logo-box"><img src="/images/LOGOS/DIGITECH.jpg" alt="Digitech" /></div>
-              <div className="logo-box"><img src="/images/LOGOS/BULDING.jpg" alt="Building" /></div>
-              <div className="logo-box"><img src="/images/LOGOS/PHARMACY.jpg" alt="Pharmacy" /></div>
-              <div className="logo-box"><img src="/images/LOGOS/TYRE.jpg" alt="Tyre" /></div>
+              <div className="logo-box"><img loading="lazy" decoding="async" src="/grp_img/GOLD.jpg" alt="Gold" /></div>
+              <div className="logo-box"><img loading="lazy" decoding="async" src="/images/LOGOS/MEDICAL.jpg" alt="Medical" /></div>
+              <div className="logo-box"><img loading="lazy" decoding="async" src="/images/LOGOS/DIGITECH.jpg" alt="Digitech" /></div>
+              <div className="logo-box"><img loading="lazy" decoding="async" src="/images/LOGOS/BULDING.jpg" alt="Building" /></div>
+              <div className="logo-box"><img loading="lazy" decoding="async" src="/images/LOGOS/PHARMACY.jpg" alt="Pharmacy" /></div>
+              <div className="logo-box"><img loading="lazy" decoding="async" src="/images/LOGOS/TYRE.jpg" alt="Tyre" /></div>
             </div>
           </div>
 
@@ -394,22 +393,22 @@ function MyComponent() {
           <div className="features">
 
             <div className="feature-box">
-              <img src="/images/handshake-svgrepo-com (1).svg" alt="Placement Icon" />
+              <img loading="lazy" decoding="async" src="/images/handshake-svgrepo-com (1).svg" alt="" />
               <h3>Career-Focused Support</h3>
             </div>
 
             <div className="feature-box">
-              <img src="/images/suit-and-tie-outfit.png" alt="Expert Trainers Icon" />
+              <img loading="lazy" decoding="async" src="/images/suit-and-tie-outfit.png" alt="" />
               <h3>Expert Mentorship</h3>
             </div>
 
             <div className="feature-box">
-              <img src="/images/icons8-coding-50.png" alt="Project Icon" />
+              <img loading="lazy" decoding="async" src="/images/icons8-coding-50.png" alt="" />
               <h3>Project-Based Learning</h3>
             </div>
 
             <div className="feature-box">
-              <img src="/images/icons8-iso-50.png" alt="ISO Certified Icon" />
+              <img loading="lazy" decoding="async" src="/images/icons8-iso-50.png" alt="" />
               <h3>International Standards</h3>
             </div>
 
@@ -423,20 +422,20 @@ function MyComponent() {
 
           <div className="footer-left">
             <div className="logo-row">
-              <img src="/images/LOGOS/LOGO 2.png" alt="Logo" className="footer-logo" />
-              <img src="/images/LOGOS/iso 9001 copy.png" alt="ISO Quality Logo" className="footer-logo-small" />
-              <img src="/images/LOGOS/WhatsApp Image 2025-05-24 at 11.55.50_e5bd1db6.png" alt="ISO Education Logo" className="footer-logo-small" />
-              <img src="/images/LOGOS/IAF.png" alt="IAF Logo" className="footer-logo-small" />
+              <img loading="lazy" decoding="async" src="/images/LOGOS/LOGO 2.png" alt="Suha Digitech" className="footer-logo" />
+              <img loading="lazy" decoding="async" src="/images/LOGOS/iso 9001 copy.png" alt="ISO Quality Logo" className="footer-logo-small" />
+              <img loading="lazy" decoding="async" src="/images/LOGOS/WhatsApp Image 2025-05-24 at 11.55.50_e5bd1db6.png" alt="ISO Education Logo" className="footer-logo-small" />
+              <img loading="lazy" decoding="async" src="/images/LOGOS/IAF.png" alt="IAF Logo" className="footer-logo-small" />
             </div>
           </div>
 
           <div className="footer-center">
             <h3>Resources</h3>
             <ul>
-              <li>Artificial Intelligence Developer</li>
-              <li>Data Science with Analytics</li>
-              <li>Python Fullstack with React Developer</li>
-              <li>AI Integrated Digital Marketing</li>
+              <li><a href="/artificial-intelligence-course">Artificial Intelligence (AI)</a></li>
+              <li><a href="/data-science-with-analytics">Data Science with Analytics</a></li>
+              <li><a href="/python-full-stack-with-react">Python Full Stack Development with React</a></li>
+              <li><a href="/digital-marketing-with-graphic-design">Digital Marketing with Graphic Design</a></li>
             </ul>
           </div>
 
@@ -444,12 +443,14 @@ function MyComponent() {
             <h3>Contact</h3>
             <a href="https://www.instagram.com/suha.digitech">
               <p>
-                <img src="/images/instagram.png" alt="Instagram" className="icon" />
+                <img loading="lazy" decoding="async" src="/images/instagram.png" alt="" className="icon" />
                 suha.digitech
               </p>
             </a>
             <p>📧 suhadigitech@gmail.com</p>
             <p>📞 8590338499</p>
+            <p><a href="/locations/nilambur">Nilambur campus</a></p>
+            <p><a href="/locations/kochi">Kochi campus</a></p>
           </div>
 
         </div>
