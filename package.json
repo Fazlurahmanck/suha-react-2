@@ -14,8 +14,10 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
+    "prestart": "node blog/build.cjs --development",
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "postbuild": "node blog/build.cjs",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },

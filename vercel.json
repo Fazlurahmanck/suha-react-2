@@ -10,7 +10,9 @@
     { "source": "/data-science-with-analytics/index.html", "destination": "/data-science-with-analytics", "permanent": true },
     { "source": "/artificial-intelligence-course/index.html", "destination": "/artificial-intelligence-course", "permanent": true },
     { "source": "/locations/nilambur/index.html", "destination": "/locations/nilambur", "permanent": true },
-    { "source": "/locations/kochi/index.html", "destination": "/locations/kochi", "permanent": true }
+    { "source": "/locations/kochi/index.html", "destination": "/locations/kochi", "permanent": true },
+    { "source": "/blog/index.html", "destination": "/blog", "permanent": true },
+    { "source": "/blog/:slug([a-z0-9-]+)/index.html", "destination": "/blog/:slug", "permanent": true }
   ],
   "rewrites": [
     { "source": "/python-full-stack-with-react", "destination": "/python-full-stack-with-react/index.html" },
@@ -18,6 +20,8 @@
     { "source": "/data-science-with-analytics", "destination": "/data-science-with-analytics/index.html" },
     { "source": "/artificial-intelligence-course", "destination": "/artificial-intelligence-course/index.html" },
     { "source": "/locations/nilambur", "destination": "/locations/nilambur/index.html" },
-    { "source": "/locations/kochi", "destination": "/locations/kochi/index.html" }
+    { "source": "/locations/kochi", "destination": "/locations/kochi/index.html" },
+    { "source": "/blog", "destination": "/blog/index.html" },
+    { "source": "/blog/:slug([a-z0-9-]+)", "destination": "/blog/:slug/index.html" }
   ]
 }
