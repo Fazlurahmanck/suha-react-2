@@ -36,7 +36,7 @@ module.exports = [
     courseCategory: "python-full-stack",
     author: "Suha Digitech",
     publishedDate: "2026-12-11",
-    modifiedDate: null,
+    modifiedDate: "2026-12-11",
     featuredImage: {
       src: "/images/python-full-stack-course-malappuram.jpg",
       width: 1734,
@@ -90,7 +90,7 @@ module.exports = [
     courseCategory: "artificial-intelligence",
     author: "Suha Digitech",
     publishedDate: "2026-12-11",
-    modifiedDate: null,
+    modifiedDate: "2026-12-11",
     featuredImage: {
       src: "/images/artificial-intelligence-course-malappuram.jpg",
       width: 1734,

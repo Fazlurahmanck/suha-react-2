@@ -64,7 +64,7 @@ Small projects can help students connect theory with practical skills. Examples 
 
 For each project, define the problem, identify an appropriate dataset, document assumptions, evaluate results and explain limitations. A portfolio that demonstrates this process can be more informative than a collection of screenshots. These are suggested practice projects, not a guarantee of projects included in the institute's course.
 
-## Artificial Intelligence Training in Nilambur and Nearby Areas
+## Artificial Intelligence Course in Nilambur
 
 Suha Digitech is located in Chandakkunnu, Nilambur, providing a local training option for students exploring AI education in Malappuram district. Learners from Edakkara and Chungathara can enquire about available batches, while students travelling from Wandoor, Kalikavu and Edavanna can compare class schedules with their travel requirements.
 
