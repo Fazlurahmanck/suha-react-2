@@ -227,6 +227,11 @@
 
     /* Responsive */
     @media (max-width: 768px) {
+      .slider-container::before,
+      .slider-container::after {
+        content: none;
+      }
+
       .section-title {
         font-size: 32px;
       }
