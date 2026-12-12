@@ -6,6 +6,14 @@ import { Autoplay } from "swiper/modules";
 import "swiper/css";
 
 const placements = [
+  ["placement-mufsila-d.webp", "Mufsila D"],
+  ["placement-safa-sherin.webp", "Safa Sherin"],
+  ["placement-musliha.webp", "Musliha"],
+  ["placement-adith-raj.webp", "Adith Raj"],
+  ["placement-shadil.webp", "Shadil"],
+  ["placement-badusha.webp", "Badusha"],
+  ["placement-sinan.webp", "Sinan"],
+  ["placement-muhammed-irfan.webp", "Muhammed Irfan"],
   ["adharsh.jpg", "Adharsh P"],
   ["adilck.jpg", "Adhil CK"],
   ["shadiya.jpg", "Shadhiya V"],
