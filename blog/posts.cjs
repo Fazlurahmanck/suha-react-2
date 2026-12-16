@@ -1,5 +1,32 @@
 module.exports = [
   {
+    id: "digital-marketing-institute-nilambur-three-skills",
+    slug: "digital-marketing-institute-in-nilambur",
+    breadcrumbTitle: "Digital Marketing Institute in Nilambur",
+    title: "Digital Marketing Institute in Nilambur – Learn 3 Essential Digital Skills",
+    excerpt: "Explore SUHA DIGITECH's six-month AI-integrated Digital Marketing course in Nilambur, combining digital marketing, graphic designing and video editing with practical training and real projects.",
+    category: "Digital Marketing with Graphic Design",
+    courseCategory: "digital-marketing",
+    author: "SUHA DIGITECH",
+    publishedDate: "2026-12-16",
+    modifiedDate: null,
+    featuredImage: {
+      src: "/images/digital-marketing-institute-in-nilambur.png",
+      width: 1734,
+      height: 907,
+    },
+    imageAlt: "Digital Marketing Institute in Nilambur - SUHA DIGITECH",
+    seoTitle: "Digital Marketing Institute in Nilambur | SUHA DIGITECH",
+    description: "Looking for a digital marketing institute in Nilambur? Learn AI-integrated digital marketing, graphic design and video editing at SUHA DIGITECH.",
+    contentFile: "digital-marketing-institute-in-nilambur.md",
+    callToAction: {
+      heading: "Enquire About Digital Marketing Training in Nilambur",
+      description: "Contact our admissions team about the current syllabus, fees and upcoming batches.",
+      coursePath: "/digital-marketing-with-graphic-design",
+      campus: "nilambur",
+    },
+  },
+  {
     id: "digital-marketing-malappuram",
     slug: "digital-marketing-course-in-malappuram",
     breadcrumbTitle: "Digital Marketing Course in Malappuram",
